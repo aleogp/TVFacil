@@ -1,26 +1,16 @@
 {
-  "actualizado": "2026-11-30T07:23:29+01:00",
+  "actualizado": "2026-12-03T07:19:49+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
-    {
-      "epoch": 1796243400,
-      "inicio": "2026-12-02T21:30:00+01:00",
-      "rival": "Atlético de Madrid",
-      "local": true,
-      "competicion": "LaLiga",
-      "app": "dgo",
-      "canal": "DSports",
-      "fuente": "https://larepublica.pe/deportes/2026/11/28/barcelona-vs-atletico-de-madrid-fecha-hora-y-canal-de-tv-para-ver-el-partidazo-por-laliga-de-espana-202627-445004"
-    },
     {
       "epoch": 1796500800,
       "inicio": "2026-12-05T21:00:00+01:00",
       "rival": "Celta",
       "local": true,
       "competicion": "LaLiga",
-      "app": "",
-      "canal": "",
-      "fuente": ""
+      "app": "disney",
+      "canal": "ESPN",
+      "fuente": "https://larepublica.pe/deportes/2026/12/02/barcelona-celta-de-vigo-fecha-hora-y-canal-del-partido-por-la-fecha-15-de-laliga-de-espana-202627-67126"
     },
     {
       "epoch": 1796760000,
@@ -29,6 +19,16 @@
       "local": true,
       "competicion": "Champions League",
       "app": "disney",
+      "canal": "",
+      "fuente": ""
+    },
+    {
+      "epoch": 1797096600,
+      "inicio": "2026-12-12T18:30:00+01:00",
+      "rival": "Málaga",
+      "local": false,
+      "competicion": "LaLiga",
+      "app": "",
       "canal": "",
       "fuente": ""
     }
