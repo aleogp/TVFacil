@@ -1,17 +1,7 @@
 {
-  "actualizado": "2026-12-05T13:19:07+01:00",
+  "actualizado": "2026-12-06T07:18:47+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
-    {
-      "epoch": 1796500800,
-      "inicio": "2026-12-05T21:00:00+01:00",
-      "rival": "Celta",
-      "local": true,
-      "competicion": "LaLiga",
-      "app": "disney",
-      "canal": "ESPN",
-      "fuente": "https://larepublica.pe/deportes/2026/12/02/barcelona-celta-de-vigo-fecha-hora-y-canal-del-partido-por-la-fecha-15-de-laliga-de-espana-202627-67126"
-    },
     {
       "epoch": 1796760000,
       "inicio": "2026-12-08T21:00:00+01:00",
@@ -28,6 +18,16 @@
       "rival": "Málaga",
       "local": false,
       "competicion": "LaLiga",
+      "app": "",
+      "canal": "",
+      "fuente": ""
+    },
+    {
+      "epoch": 1797364800,
+      "inicio": "2026-12-15T21:00:00+01:00",
+      "rival": "Zaragoza",
+      "local": false,
+      "competicion": "Copa del Rey",
       "app": "",
       "canal": "",
       "fuente": ""
