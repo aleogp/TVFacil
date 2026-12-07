@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T07:18:47+01:00",
+  "actualizado": "2026-12-07T07:23:56+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
     {
@@ -28,9 +28,9 @@
       "rival": "Zaragoza",
       "local": false,
       "competicion": "Copa del Rey",
-      "app": "",
+      "app": "disney",
       "canal": "",
-      "fuente": ""
+      "fuente": "https://tavilatam.com/latinoamerica-espn-adquiere-los-derechos-de-transmision-de-la-copa-del-rey-para-sudamerica-hispanoparlante/"
     }
   ]
 }
