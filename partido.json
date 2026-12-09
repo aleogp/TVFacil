@@ -1,26 +1,16 @@
 {
-  "actualizado": "2026-12-07T07:23:56+01:00",
+  "actualizado": "2026-12-09T07:18:51+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
-    {
-      "epoch": 1796760000,
-      "inicio": "2026-12-08T21:00:00+01:00",
-      "rival": "Manchester City",
-      "local": true,
-      "competicion": "Champions League",
-      "app": "disney",
-      "canal": "Disney+ Premium",
-      "fuente": "https://www.livesoccertv.com/match/manchester-city-vs-barcelona/1999j"
-    },
     {
       "epoch": 1797096600,
       "inicio": "2026-12-12T18:30:00+01:00",
       "rival": "Málaga",
       "local": false,
       "competicion": "LaLiga",
-      "app": "",
-      "canal": "",
-      "fuente": ""
+      "app": "disney",
+      "canal": "Disney+ Premium",
+      "fuente": "https://www.livesoccertv.com/ru/match/barcelona-vs-malaga/1awgb"
     },
     {
       "epoch": 1797364800,
@@ -31,6 +21,16 @@
       "app": "disney",
       "canal": "",
       "fuente": "https://tavilatam.com/latinoamerica-espn-adquiere-los-derechos-de-transmision-de-la-copa-del-rey-para-sudamerica-hispanoparlante/"
+    },
+    {
+      "epoch": 1797710400,
+      "inicio": "2026-12-19T21:00:00+01:00",
+      "rival": "Real Sociedad",
+      "local": true,
+      "competicion": "LaLiga",
+      "app": "",
+      "canal": "",
+      "fuente": ""
     }
   ]
 }
