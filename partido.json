@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T07:18:51+01:00",
+  "actualizado": "2026-12-11T13:18:39+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
     {
@@ -9,7 +9,7 @@
       "local": false,
       "competicion": "LaLiga",
       "app": "disney",
-      "canal": "Disney+ Premium",
+      "canal": "ESPN 2",
       "fuente": "https://www.livesoccertv.com/ru/match/barcelona-vs-malaga/1awgb"
     },
     {
