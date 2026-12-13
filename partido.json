@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T07:19:16+01:00",
+  "actualizado": "2026-12-13T13:18:20+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
     {
@@ -9,8 +9,8 @@
       "local": false,
       "competicion": "Copa del Rey",
       "app": "disney",
-      "canal": "",
-      "fuente": "https://tavilatam.com/latinoamerica-espn-adquiere-los-derechos-de-transmision-de-la-copa-del-rey-para-sudamerica-hispanoparlante/"
+      "canal": "Disney+ Premium",
+      "fuente": "https://www.futbolenvivocolombia.com/equipo/fc-barcelona"
     },
     {
       "epoch": 1797710400,
