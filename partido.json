@@ -1,17 +1,7 @@
 {
-  "actualizado": "2026-12-11T13:18:39+01:00",
+  "actualizado": "2026-12-13T07:19:16+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
-    {
-      "epoch": 1797096600,
-      "inicio": "2026-12-12T18:30:00+01:00",
-      "rival": "Málaga",
-      "local": false,
-      "competicion": "LaLiga",
-      "app": "disney",
-      "canal": "ESPN 2",
-      "fuente": "https://www.livesoccertv.com/ru/match/barcelona-vs-malaga/1awgb"
-    },
     {
       "epoch": 1797364800,
       "inicio": "2026-12-15T21:00:00+01:00",
@@ -27,6 +17,16 @@
       "inicio": "2026-12-19T21:00:00+01:00",
       "rival": "Real Sociedad",
       "local": true,
+      "competicion": "LaLiga",
+      "app": "",
+      "canal": "",
+      "fuente": ""
+    },
+    {
+      "epoch": 1798920000,
+      "inicio": "2027-01-02T21:00:00+01:00",
+      "rival": "Espanyol",
+      "local": false,
       "competicion": "LaLiga",
       "app": "",
       "canal": "",
