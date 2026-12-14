@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T13:18:20+01:00",
+  "actualizado": "2026-12-14T13:24:09+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
     {
@@ -10,7 +10,7 @@
       "competicion": "Copa del Rey",
       "app": "disney",
       "canal": "Disney+ Premium",
-      "fuente": "https://www.futbolenvivocolombia.com/equipo/fc-barcelona"
+      "fuente": "https://www.tecnogus.com.co/copa-del-rey-dieciseisavos-donde-ver-disney/"
     },
     {
       "epoch": 1797710400,
