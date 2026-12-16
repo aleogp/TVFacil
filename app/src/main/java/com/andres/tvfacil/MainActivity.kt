@@ -42,6 +42,8 @@ class MainActivity : Activity() {
     private lateinit var saverPhoto: ImageView
     private lateinit var saverClock: TextView
     private var resumed = false
+    // true cuando TV Fácil abrió otra app (Disney, DGO…): al volver, se apaga la VPN
+    private var abrioOtraApp = false
     private var saverIndex = 0
     private var saverStartedAt = 0L
     private var buttons: MutableList<TvButton> = mutableListOf()
@@ -176,6 +178,12 @@ class MainActivity : Activity() {
     override fun onResume() {
         super.onResume()
         resumed = true
+        handler.removeCallbacks(vpnOffRunnable)
+        // Volvieron a TV Fácil después de ver algo: ya no hace falta la VPN.
+        if (abrioOtraApp) {
+            abrioOtraApp = false
+            apagarVpn()
+        }
         buttons = Config.load(this)
         updateBarra()
         buildGrid()
@@ -273,6 +281,9 @@ class MainActivity : Activity() {
     override fun onPause() {
         super.onPause()
         resumed = false
+        // Si se quedan viendo otra app muchas horas, la VPN se apaga sola igual.
+        handler.removeCallbacks(vpnOffRunnable)
+        handler.postDelayed(vpnOffRunnable, VPN_MAX_HORAS * 60 * 60_000L)
         handler.removeCallbacks(tick)
         handler.removeCallbacks(idleRunnable)
         handler.removeCallbacks(saverStep)
@@ -481,10 +492,26 @@ class MainActivity : Activity() {
             ?: return false
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         return try {
-            startActivity(intent); true
+            startActivity(intent)
+            abrioOtraApp = true
+            true
         } catch (e: Exception) {
             false
         }
+    }
+
+    // ---------- Apagado automático de la VPN ----------
+
+    private val vpnOffRunnable = Runnable { apagarVpn() }
+
+    /** Apaga la VPN de TV Fácil si está prendida (en segundo plano). */
+    private fun apagarVpn() {
+        Thread {
+            try {
+                if (Vpn.current(this) != null) Vpn.switchTo(this, null)
+            } catch (_: Exception) {
+            }
+        }.start()
     }
 
     /** Abre la ficha de la app en la tienda (Amazon primero, luego Google Play). */
@@ -743,6 +770,7 @@ class MainActivity : Activity() {
         private const val REQ_PARTIDO = 43
         private const val SAVER_AFTER = 3 * 60_000L   // salvapantallas tras 3 min sin tocar
         private const val SAVER_MAX = 60 * 60_000L    // y como mucho 1 hora
+        private const val VPN_MAX_HORAS = 5L           // VPN prendida fuera de TV Fácil como mucho 5 h
     }
 
     private fun isLight(c: Int): Boolean {
