@@ -1,26 +1,16 @@
 {
-  "actualizado": "2026-12-14T13:24:09+01:00",
+  "actualizado": "2026-12-16T07:18:09+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
-    {
-      "epoch": 1797364800,
-      "inicio": "2026-12-15T21:00:00+01:00",
-      "rival": "Zaragoza",
-      "local": false,
-      "competicion": "Copa del Rey",
-      "app": "disney",
-      "canal": "Disney+ Premium",
-      "fuente": "https://www.tecnogus.com.co/copa-del-rey-dieciseisavos-donde-ver-disney/"
-    },
     {
       "epoch": 1797710400,
       "inicio": "2026-12-19T21:00:00+01:00",
       "rival": "Real Sociedad",
       "local": true,
       "competicion": "LaLiga",
-      "app": "",
-      "canal": "",
-      "fuente": ""
+      "app": "disney",
+      "canal": "Disney+ Premium",
+      "fuente": "https://www.espn.com.pe/futbol/espana/nota/_/id/17641100/barcelona-vs-real-sociedad-laliga-2026-27-equipo-fecha-hora-y-tv-en-vivo"
     },
     {
       "epoch": 1798920000,
