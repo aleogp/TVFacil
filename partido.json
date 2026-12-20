@@ -1,17 +1,7 @@
 {
-  "actualizado": "2026-12-17T07:20:14+01:00",
+  "actualizado": "2026-12-20T07:19:12+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
-    {
-      "epoch": 1797710400,
-      "inicio": "2026-12-19T21:00:00+01:00",
-      "rival": "Real Sociedad",
-      "local": true,
-      "competicion": "LaLiga",
-      "app": "disney",
-      "canal": "Disney+ Premium",
-      "fuente": "https://www.espn.com.pe/futbol/espana/nota/_/id/17641100/barcelona-vs-real-sociedad-laliga-2026-27-equipo-fecha-hora-y-tv-en-vivo"
-    },
     {
       "epoch": 1798920000,
       "inicio": "2027-01-02T21:00:00+01:00",
