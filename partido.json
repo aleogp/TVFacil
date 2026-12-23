@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T13:19:41+01:00",
+  "actualizado": "2026-12-23T07:24:07+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
     {
@@ -8,9 +8,9 @@
       "rival": "Espanyol",
       "local": false,
       "competicion": "LaLiga",
-      "app": "",
-      "canal": "",
-      "fuente": ""
+      "app": "disney",
+      "canal": "Disney+ Premium",
+      "fuente": "https://www.livesoccertv.com/match/4362989/espanyol-vs-barcelona/"
     },
     {
       "epoch": 1799352000,
