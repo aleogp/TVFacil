@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T07:24:07+01:00",
+  "actualizado": "2027-01-01T07:19:13+01:00",
   "nota": "Lo actualiza una tarea programada de Claude. epoch = hora de inicio en segundos UTC. app = disney | dgo | (vacío si no se sabe).",
   "partidos": [
     {
@@ -9,8 +9,8 @@
       "local": false,
       "competicion": "LaLiga",
       "app": "disney",
-      "canal": "Disney+ Premium",
-      "fuente": "https://www.livesoccertv.com/match/4362989/espanyol-vs-barcelona/"
+      "canal": "ESPN",
+      "fuente": "https://www.semana.com/deportes/articulo/espanyol-vs-barcelona-canal-de-tv-y-hora-exacta-para-ver-el-primer-clasico-del-2027/202640/"
     },
     {
       "epoch": 1799352000,
